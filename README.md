@@ -1,6 +1,6 @@
 # Murat Bulat
 
-IT Infrastructure Specialist based in Türkiye. I develop tools for network and system administration.
+Senior IT Infrastructure Specialist based in Türkiye. I develop tools for network and system administration.
 
 ## Network tools
 
