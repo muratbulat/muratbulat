@@ -5,7 +5,6 @@ Senior IT Infrastructure Specialist based in Türkiye. I develop tools for netwo
 ## Network tools
 
 - [IPMaster](https://github.com/muratbulat/ipmaster) — Cross-platform network scanner and administration toolkit.
-- [fayton](https://github.com/muratbulat/fayton) — Automation scripts for Brocade SAN and VMware vSphere.
 
 ## NetBox plugins
 
